@@ -132,7 +132,7 @@ Two isolation modes running side-by-side on one PostgreSQL instance:
 ## Quick Start
 
 ```bash
-git clone <repo-url> && cd stratapay
+git clone https://github.com/VanshDevChoudhary/Strata-Pay.git && cd Strata-Pay
 npm install
 
 # start infrastructure
